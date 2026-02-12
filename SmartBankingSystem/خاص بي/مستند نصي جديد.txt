@@ -1,0 +1,21 @@
+main.py → ملف تشغيل المشروع الرئيسي
+
+auth.py → تسجيل الدخول وإدارة المستخدمين
+
+banking.py → العمليات البنكية (إيداع، سحب، تحويل)
+
+exchange.py → صرافة العملات
+
+files.py → التعامل مع الملفات (قراءة وكتابة)
+
+reports.py → التقارير وعرض كشف الحساب
+
+📂 مجلد البيانات
+
+data/clients.txt → بيانات العملاء
+
+data/users.txt → بيانات المستخدمين (admin, teller, client)
+
+data/transactions.txt → العمليات المالية
+
+data/exchange_rates.txt → أسعار الصرف للعملات
